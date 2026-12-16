@@ -16,4 +16,4 @@ The advising workbook, counseling role-play, global engagement map, and visual w
 
 ## First release
 
-The first version covers one complete scenario. The project is currently at the planning stage.
+The first version covers one complete scenario. The first release is implemented. See the [live demo in the README](../README.md#live-demos) and the [progress log](Progress%20Log.md).
