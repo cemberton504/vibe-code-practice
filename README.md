@@ -2,6 +2,10 @@
 
 A small browser countdown timer built with plain HTML, CSS, and JavaScript.
 
+## Live demo
+
+[Open the Interval timer](https://rawcdn.githack.com/cemberton504/vibe-code-practice/a0f9262289aa3fdf6c8844724b98b853d8160a7b/index.html). The preview is served by raw.githack.com and may show an **Open the page** prompt on your first visit.
+
 ## Run locally
 
 Open `index.html` in a browser. There are no dependencies to install or build steps to run.
