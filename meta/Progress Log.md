@@ -12,3 +12,4 @@
 6. Built the Lab with three instructional decisions, an updating lesson preview, choice-specific feedback, a side-by-side comparison, and controls to revise or reset choices.
 7. Updated the README with both live demos. Added the [map of contents](MOC.md) and linked this chronological log from the README and MOC.
 8. Verified both live demos in a browser. Exercised all Lab choices, keyboard navigation, revising decisions, reset, and a 390-pixel-wide mobile layout.
+9. Added [repository instructions](../AGENTS.md) to record every repository update in this log and commit the entry with the corresponding changes.
