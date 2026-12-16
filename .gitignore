@@ -1,0 +1,16 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor scratch files
+*.swp
+*~
+.vscode/
+
+# Local configuration and tooling
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
