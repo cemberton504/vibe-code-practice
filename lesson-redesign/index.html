@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2fb">
+  <meta name="description" content="Redesign a short online lesson through three instructional decisions.">
+  <title>Lesson Redesign Lab</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./lab.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="./index.html"><span class="mark" aria-hidden="true">▤</span> Lesson Redesign Lab</a>
+      <a class="text-link" href="../index.html">Open timer</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Redesign a lesson.</h1>
+      <p>Turn a video and recall quiz into a lesson where students practice evaluating online sources.</p>
+    </section>
+
+    <section class="goal" aria-labelledby="goal-title">
+      <h2 id="goal-title">Learning goal</h2>
+      <p>Students can choose the more credible of two sources and explain their choice using evidence.</p>
+    </section>
+
+    <noscript><p>Enable JavaScript to use the redesign lab.</p></noscript>
+
+    <div id="lab" hidden>
+      <nav class="progress" aria-label="Redesign steps">
+        <button type="button" data-step="0"><span>1</span> Practice</button>
+        <button type="button" data-step="1"><span>2</span> Evidence</button>
+        <button type="button" data-step="2"><span>3</span> Feedback</button>
+        <button type="button" data-step="3" disabled><span>4</span> Compare</button>
+      </nav>
+
+      <div class="workspace" id="workspace">
+        <section class="panel decision" aria-labelledby="step-title">
+          <p class="kicker" id="step-count"></p>
+          <h2 id="step-title" tabindex="-1"></h2>
+          <fieldset>
+            <legend class="sr-only" id="choice-legend"></legend>
+            <div class="options" id="options"></div>
+          </fieldset>
+          <div class="tradeoff" id="tradeoff" role="status"></div>
+          <div class="actions">
+            <button type="button" id="back">Back</button>
+            <button class="primary" type="button" id="next" disabled>Continue</button>
+          </div>
+        </section>
+
+        <aside class="panel preview" aria-labelledby="preview-title">
+          <h2 id="preview-title">Lesson preview</h2>
+          <dl id="preview"></dl>
+        </aside>
+      </div>
+
+      <section id="comparison" aria-labelledby="comparison-title" hidden>
+        <h2 id="comparison-title" tabindex="-1">Compare your lessons</h2>
+        <p class="summary" id="summary"></p>
+        <div class="comparison-grid">
+          <section class="panel original" aria-labelledby="original-title">
+            <h3 id="original-title">Original lesson</h3>
+            <dl id="original"></dl>
+          </section>
+          <section class="panel preview" aria-labelledby="redesign-title">
+            <h3 id="redesign-title">Your redesign</h3>
+            <dl id="redesign"></dl>
+          </section>
+        </div>
+      </section>
+
+      <footer class="lab-footer">
+        <button type="button" id="reset">Reset choices</button>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
