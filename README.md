@@ -1,28 +1,26 @@
-# Interval
+# Vibe Code Practice
 
-A small browser countdown timer built with plain HTML, CSS, and JavaScript.
+Two browser projects built with plain HTML, CSS, and JavaScript.
 
-## Live demo
+## Live demos
 
-[Open the Interval timer](https://rawcdn.githack.com/cemberton504/vibe-code-practice/a0f9262289aa3fdf6c8844724b98b853d8160a7b/index.html). The preview is served by raw.githack.com and may show an **Open the page** prompt on your first visit.
+| Project | Play | Run locally |
+| --- | --- | --- |
+| Interval | [Open the countdown timer](https://rawcdn.githack.com/cemberton504/vibe-code-practice/f942b02f8ec38fd3e184164359547ba716b3ecdb/index.html) | Open [`index.html`](index.html) |
+| Lesson Redesign Lab | [Open the lesson lab](https://rawcdn.githack.com/cemberton504/vibe-code-practice/f942b02f8ec38fd3e184164359547ba716b3ecdb/lesson-redesign/index.html) | Open [`lesson-redesign/index.html`](lesson-redesign/index.html) |
 
-## Run locally
+The previews are pinned to a Git commit. On a first visit, raw.githack.com may ask you to choose **Open the page**. To run either project locally, clone or download the repository and open its HTML file. There are no dependencies or build steps.
 
-Open `index.html` in a browser. There are no dependencies to install or build steps to run.
+## Interval
 
-## Use the timer
+Choose a preset or enter 1–99 minutes. Start, pause, resume, or reset the countdown. When time runs out, choose **Start again** to repeat the same duration. The timer uses a deadline so a background tab can catch up when you return.
 
-- Choose 1, 5, 10, or 25 minutes, or enter a whole number from 1 to 99 and select **Set**.
-- Select **Start** to begin. Use **Pause** and **Resume** to keep your current place.
-- **Reset** restores the selected duration. Changing the duration also stops and resets the countdown.
-- When the countdown reaches zero, **Start again** runs the same duration.
+## Lesson Redesign Lab
 
-## Edit the project
+Redesign a fictional lesson about evaluating online sources. Choose what students practice, what evidence they submit, and when they receive feedback. Each choice changes the lesson preview and explains a trade-off. After all three choices, compare your redesign with the original lesson and revisit any decision.
 
-| File | What it controls |
-| --- | --- |
-| `index.html` | Page structure, labels, and preset buttons |
-| `styles.css` | Layout, colors, and the progress ring |
-| `timer.js` | Countdown, presets, and timer controls |
+## Project notes
 
-The countdown uses a clock deadline, so when a background tab catches up, the display reflects the time that has elapsed.
+- [Map of contents (MOC)](meta/MOC.md)
+- [Progress log](meta/Progress%20Log.md)
+- [Lesson Redesign Lab work plan](meta/Work%20Plan.md)
